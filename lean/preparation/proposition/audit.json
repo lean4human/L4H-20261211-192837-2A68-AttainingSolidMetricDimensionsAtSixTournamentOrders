@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The first order is six and the last is eleven. Every intervening order occurs exactly once.",
+      "clause": "six-order-pairs",
+      "conclusion": "The order and lower endpoint pairs are six and four, seven and five, eight and five, nine and five, ten and five, and eleven and six.",
+      "definitions": "Each pair contains the tournament order and the conjectured lower endpoint for its solid-metric dimension.",
+      "dependencies": "The six numerical pairs come from Conjecture Three dot Four and are literal arguments to the local predicate.",
+      "hypotheses": "Each pair fixes the number of vertices and the lower end of the inclusive range of requested dimensions.",
+      "nonvacuity": "At each listed order its lower endpoint is at most the order, so there is at least one dimension to test.",
+      "quantifiers": "The six conjunction components apply the same assertion at each pair printed in the paper.",
+      "scope_and_credit": "Hakanen and Pavan provide the six lower endpoints. The subsequent paragraph uses them in the separate attainment question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The inequalities include both endpoints. Proposition Three dot Three provides witnesses for the upper endpoints.",
+      "clause": "attainment-at-each-value",
+      "conclusion": "For each allowed value a tournament of exactly the specified order has solid-metric dimension equal to that value.",
+      "definitions": "A relation on the finite label type encodes a tournament of the specified order. Relabeling preserves the dimension.",
+      "dependencies": "The relation uses the tournament and dimension predicates defined in the target, with the basic types and operations from Mathlib.",
+      "hypotheses": "Both bounds are weak inequalities. The lower endpoint is positive in every case, so every integer allowed by the text is a natural number.",
+      "nonvacuity": "Every listed range is nonempty and the existential condition requires a witness at each of its values.",
+      "quantifiers": "The dimension is universally quantified in each case. The tournament relation is existentially quantified after the choice of dimension.",
+      "scope_and_credit": "Page eight requests this attainment result immediately after the numbered conjecture. The conjecture asserts a universal lower bound for each listed order.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The diagonal pairs satisfy irreflexivity. The exclusive orientation applies to off-diagonal pairs.",
+      "clause": "tournament",
+      "conclusion": "The two conditions together characterize the orientations of the complete graph on the finite vertex set.",
+      "definitions": "The diagonal condition forbids loops. The exclusive disjunction gives exactly one arc for each distinct pair.",
+      "dependencies": "The target uses a binary relation and the Mathlib operation for exclusive disjunction.",
+      "hypotheses": "The underlying vertex set is finite and has the specified order. No connectivity condition is imposed.",
+      "nonvacuity": "A total ordering of the labels induces a tournament at every one of the designated orders.",
+      "quantifiers": "The edge relation is on ordered pairs. Its orientation condition applies to every pair of distinct vertices.",
+      "scope_and_credit": "Page seven begins the complete graph subsection by defining tournaments as orientations of complete graphs.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty walk gives distance zero to the start vertex itself. The infimum is infinity when the endpoint is unreachable.",
+      "clause": "directed-distance",
+      "conclusion": "Deleting repeated-vertex cycles identifies the least directed walk length with the shortest directed path length.",
+      "definitions": "Every quiver edge is given by the relation in the indicated direction. The walk length counts these edges.",
+      "dependencies": "Mathlib provides quiver paths, their lengths, and the complete lattice of extended natural numbers.",
+      "hypotheses": "Both endpoints are vertices of the same tournament, and the definition applies to every reachability case.",
+      "nonvacuity": "Reachability provides at least one finite walk length, and the set of such natural lengths then has a least element.",
+      "quantifiers": "For each ordered pair of vertices the infimum ranges over directed walks from the first vertex to the second.",
+      "scope_and_credit": "The convention before Definition One dot One on page three specifies the edge direction and assigns infinity for unreachability.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A singleton gives the distance to its unique member. If every member is unreachable, the minimum is infinity.",
+      "clause": "distance-to-set",
+      "conclusion": "The extended-natural infimum over the nonempty finite subset equals the minimum of the member distances.",
+      "definitions": "The subtype indexes the member distances with a common start vertex and a variable endpoint in the set.",
+      "dependencies": "The definition uses the target directed distance and the Mathlib infimum over a subtype.",
+      "hypotheses": "The resolving condition uses this distance for nonempty subsets of the finite tournament.",
+      "nonvacuity": "Each set allowed by the hypothesis contributes at least one member-distance value, including when it is infinite.",
+      "quantifiers": "For each fixed start vertex and vertex set, the infimum ranges over the members of that set.",
+      "scope_and_credit": "Page three defines distance from a vertex to a set by minimizing the directed distances to all its members.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The excluded singleton gives equal distances. If the test vertex is outside the subset, it serves as a landmark in the full vertex set. If it belongs to the subset with another vertex, the other vertex serves instead.",
+      "clause": "solid-resolving",
+      "conclusion": "A set is solid-resolving if each qualifying test has some landmark where the two distances are unequal.",
+      "definitions": "A landmark measures its outgoing distance to the test vertex and its minimum outgoing distance to the subset.",
+      "dependencies": "The predicate uses the two target distance definitions with the same landmark as the starting vertex.",
+      "hypotheses": "The tested subset is nonempty and differs from the singleton of the test vertex. It may contain the test vertex with other members.",
+      "nonvacuity": "Different vertices yield admissible singleton tests at every listed order, so the existential landmark condition is substantive.",
+      "quantifiers": "The test vertex and qualifying subset are universal. A member of the landmark set is existential for each test.",
+      "scope_and_credit": "The subset quantifiers, singleton exclusion and distance inequality are those of Definition One dot One on page three.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The candidate sizes are at most the order, and the full vertex set is included among the candidates.",
+      "clause": "dimension",
+      "conclusion": "The infimum is the smallest admissible cardinality, which the attainment clause equates to its chosen dimension.",
+      "definitions": "Finite subsets of the finite vertex type represent possible landmark sets, and their cardinalities form the values to minimize.",
+      "dependencies": "The minimum uses Mathlib natural infimum and finite cardinality together with the resolving predicate in the target.",
+      "hypotheses": "Every witness is a vertex subset and must meet the full vertex and subset test in the resolving predicate.",
+      "nonvacuity": "For the full vertex set, a test vertex outside the subset or another member inside the subset yields zero on one side and a positive or infinite value on the other. Thus at least one cardinality is admissible.",
+      "quantifiers": "The infimum ranges over the natural cardinalities of finite witness sets satisfying the resolving predicate.",
+      "scope_and_credit": "The last sentence of Definition One dot One gives the minimum cardinality. Proposition Three dot Three shows the order is attained at the upper endpoint.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cd9bd58720e4cb30699adf18574860356e4428e3ad9c1344e68fe6885e9f9ee7",
+  "repository": "lean4human/L4H-20261211-192837-2A68-AttainingSolidMetricDimensionsAtSixTournamentOrders",
+  "reviewer_operation": "site-review-kMH8pQHblgBR15blPFn5Ducemt3Fgg5oRTNCPNDnTOk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The paragraph after Conjecture Three dot Four asks to prove the observed attainments. The conjecture supplies six lower endpoints and Proposition Three dot Three puts the upper endpoint at the order itself. The proposition covers every integer between those endpoints at each of the six orders. It encodes the tournament convention, infinite distance, nonempty subset, excluded vertex singleton, distinguishing landmark and minimum cardinality. The paragraph separately asks to find a lower bound for arbitrary order.",
+  "source_digest": "190fa577d57f99c8d36988b148ad2fc49e1d342ffef055bb5becf5b2b30a31e4",
+  "target_id": "proposition"
+}
