@@ -24,6 +24,30 @@
           "value": "本题问在六个指定阶数中，每个阶数的锦标赛能否实现从相应下界到该阶数之间的每个整数作为实心度量维数。"
         }
       },
+      "review": {
+        "boundary_cases": "The intervals include both endpoints. Unreachable vertices have infinite distance and the empty walk gives self distance zero. The resolving tests exclude the empty subset and the singleton of the test vertex.",
+        "correspondence": {
+          "conclusion": "At each designated order, every integer in the inclusive interval is the exact solid-metric dimension of some tournament.",
+          "correspondence": "The six applications encode the six pairs, the universal natural argument ranges over their inclusive intervals, and the existential relation encodes attainment on a labeled vertex set.",
+          "definitions": "The target uses the page seven tournament convention and the page three definitions of directed distance, distance to a nonempty set, solid-resolving sets and solid-metric dimension.",
+          "hypotheses": "The six ordered pairs specify the allowed orders and lower endpoints. A tournament witness is an orientation of the complete graph of the specified order.",
+          "reviewer": "site-review-kMH8pQHblgBR15blPFn5Ducemt3Fgg5oRTNCPNDnTOk",
+          "scope": "This is the authors’ request to prove the observed attainments for the six specified orders. The numbered conjecture gives universal lower bounds. The adjacent general-order request asks for a lower bound as a function of the order.",
+          "source_statement": "The paragraph following Conjecture Three dot Four on page eight asks for a proof of the observed attainments of all dimensions from the conjectured lower endpoints to the upper endpoint in Proposition Three dot Three."
+        },
+        "dependencies": "The target uses Mathlib finite labels, finite sets, quiver paths and infima. The question and its numeric endpoints come from page eight, with the definitions on pages three and seven.",
+        "domains": "Finite labels represent exactly the designated number of vertices. All admissible integer dimensions are natural numbers, and directed distances lie in the extended natural numbers.",
+        "evidence": {
+          "audit_sha256": "587b72eee8887f88965c4d9c9c1c380c7e900e8dda85cd2f5cfb888db95dc8aa",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cd9bd58720e4cb30699adf18574860356e4428e3ad9c1344e68fe6885e9f9ee7"
+        },
+        "nonvacuity": "Every dimension range is nonempty and every tournament has a solid-resolving set consisting of all its vertices. Each value in the range requires an actual tournament witness.",
+        "preparer": "site-publication-105131cabff5fe9e4cdfd860f77d2c13e3d62c48",
+        "reviewer": "site-review-kMH8pQHblgBR15blPFn5Ducemt3Fgg5oRTNCPNDnTOk",
+        "source_sha256": "190fa577d57f99c8d36988b148ad2fc49e1d342ffef055bb5becf5b2b30a31e4",
+        "target_digest": "b2865ed92927c61acc50812e097f440805a77d968a8fe131326ca6d038f81923"
+      },
       "source": {
         "authors": [
           "Anni Hakanen",
@@ -35,7 +59,7 @@
         "revision": "105131cabff5fe9e4cdfd860f77d2c13e3d62c48",
         "sha256": "190fa577d57f99c8d36988b148ad2fc49e1d342ffef055bb5becf5b2b30a31e4"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b2865ed92927c61acc50812e097f440805a77d968a8fe131326ca6d038f81923"
     }
   }
