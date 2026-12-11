@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-192837-2A68-AttainingSolidMetricDimensionsAtSixTournamentOrders",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $\\mathcal B=\\{(6,4),(7,5),(8,5),(9,5),(10,5),(11,6)\\}$. For every $(n,b)\\in\\mathcal B$ and every integer $k$ with $b\\le k\\le n$, does there exist a tournament $T$ on exactly $n$ vertices whose solid-metric dimension satisfies $\\beta_S(T)=k$?",
+          "title": "Can tournaments attain every solid-metric dimension in the six proposed ranges?",
+          "value": "This asks whether tournaments attain each integer from the proposed lower bound to the order as an exact solid-metric dimension, at each of the six specified orders."
+        },
+        "zh": {
+          "statement": "设 $\\mathcal B=\\{(6,4),(7,5),(8,5),(9,5),(10,5),(11,6)\\}$。对每个 $(n,b)\\in\\mathcal B$ 和每个满足 $b\\le k\\le n$ 的整数 $k$，是否都存在一个恰有 $n$ 个顶点的锦标赛 $T$，使其实心度量维数 $\\beta_S(T)=k$？",
+          "title": "六个指定阶数的锦标赛能否实现各自区间内的每个实心度量维数？",
+          "value": "本题问在六个指定阶数中，每个阶数的锦标赛能否实现从相应下界到该阶数之间的每个整数作为实心度量维数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Anni Hakanen",
+          "Pavan P D"
+        ],
+        "locator": "Page eight, Section Three, subsection One, the paragraph immediately following Conjecture Three dot Four. Proposition Three dot Three is on the same page. The distance convention and Definition One dot One are on page three.",
+        "path": "README.md",
+        "prior_credit": "Hakanen and Pavan reported the attainments from randomized computer searches and proposed proving them. They proved attainment at the upper endpoint in Proposition Three dot Three.",
+        "revision": "105131cabff5fe9e4cdfd860f77d2c13e3d62c48",
+        "sha256": "190fa577d57f99c8d36988b148ad2fc49e1d342ffef055bb5becf5b2b30a31e4"
+      },
+      "state": "preparing",
+      "target_digest": "b2865ed92927c61acc50812e097f440805a77d968a8fe131326ca6d038f81923"
+    }
+  }
 }
